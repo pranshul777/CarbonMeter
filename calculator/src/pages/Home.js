@@ -99,9 +99,9 @@ export default function Home(data) {
           <h1><b>What is your Carbon Footprint?</b></h1>
           <h3 id="homeText">Get to know your Carbon Footprint using our Calculator.</h3>
         </div>
+        <br></br>
         <div className="logos">
           <img className="headerImg" src={ckclogo} alt="ckcLogo"></img>
-          <img className="headerImg" src={iitklogo} alt="iitkLogo"></img>
         </div>
       </div>
       <div className="homeAbout">

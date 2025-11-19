@@ -3,7 +3,7 @@ const Footer = () => {
     year=year.getFullYear();
     return ( 
                 <div style={{paddingRight:"20px", paddingTop:"60px",textAlign:"right"}} id="footer">
-                  <p className="footer">©  SEE, IIT Kanpur, {year}</p>
+                  <p className="footer">© carbonmetre, {year}</p>
                 </div>
             );
           }

@@ -24,10 +24,7 @@ export default function Navbar() {
               <Link className="navItem" to="/" onClick={handleNavigation}>Home</Link>
             </li>
             <li className="nav-item">
-              <Link className="navItem" to="https://iitk.ac.in/ckc/" onClick={handleNavigation}>About CKCEPS</Link>
-            </li>
-            <li className="nav-item">
-              <Link className="navItem" to="/Connect" onClick={handleNavigation}>Connect</Link>
+              <Link className="navItem" to="/Connect" onClick={handleNavigation}>About</Link>
             </li>
           </ul>
         </div>
