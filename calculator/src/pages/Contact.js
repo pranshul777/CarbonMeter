@@ -15,7 +15,7 @@ const Contact = () => {
                 <img style={{borderRadius:"100%"}}src={CKCLogo} alt="ashish-garg"></img>
                 <h2 style={{textAlign:"center"}}>CodeMetre, LNCT Bhopal</h2>
                 <div className="links">
-                    <a className="link" href="https://github.com/pranshul777"><FontAwesomeIcon icon={faGithub} /></a>
+                    <a className="link" href="https://github.com/pranshul777/CarbonMetre"><FontAwesomeIcon icon={faGithub} /></a>
                     <a className="link" href="https://www.linkedin.com/in/pranshul-rajvaidya/"><FontAwesomeIcon icon={faLinkedin} /></a>
                 </div>
             </Card>
