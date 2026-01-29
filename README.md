@@ -55,7 +55,7 @@ The Carbon Footprint Calculator allows users to input data for different scopes 
 
 To run the Carbon Footprint Calculator on your local machine, follow these steps:
 
-1. Clone the GitHub repository: `git clone`
+1. Clone the GitHub repository: `git clone https://github.com/pranshul777/CarbonMeter.git`
 
 2. Navigate to all the directories and install dependencies in the respective directories: `npm install`.
 
